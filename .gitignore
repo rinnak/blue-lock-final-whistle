@@ -1,0 +1,11 @@
+.DS_Store
+*.rpyc
+*.rpymc
+*.rpyb
+*.save
+/game/cache/
+/game/saves/
+*-dists/
+/log.txt
+/errors.txt
+/traceback.txt

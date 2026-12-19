@@ -13,10 +13,10 @@
 
 ## Запуск из исходников
 
-Проект сделан на Ren’Py 8.3.4. Скачай [архив проекта](https://github.com/rinnak/blue-lock-final-whistle/releases/download/v1.0/BlueLock-RenPy-source.zip) и распакуй его. В [Ren’Py SDK](https://www.renpy.org/release/8.3.4) выбери папку, в которой лежит каталог `game/`, и нажми **Launch Project**.
+Проект сделан на Ren’Py 8.3.4. Клонируй репозиторий или выбери **Code → Download ZIP** и распакуй архив. В настройках [Ren’Py SDK](https://www.renpy.org/release/8.3.4) укажи родительскую папку проекта в поле **Projects Directory**. Затем выбери проект в списке и нажми **Launch Project**.
 
-- `game/script.rpy` – сценарий, выборы и развилки.
-- `game/screens.rpy`, `game/gui.rpy` и `game/options.rpy` – экраны, оформление и настройки игры.
-- `game/images/`, `game/audio/` и `game/gui/` – игровые изображения, звук и графика интерфейса.
+- [`game/script.rpy`](game/script.rpy) – сценарий, выборы и развилки.
+- [`game/screens.rpy`](game/screens.rpy), [`game/gui.rpy`](game/gui.rpy) и [`game/options.rpy`](game/options.rpy) – экраны, оформление и настройки игры.
+- [`game/images/`](game/images/), [`game/audio/`](game/audio/) и [`game/gui/`](game/gui/) – игровые изображения, звук и графика интерфейса.
 
 Это неофициальный фанатский проект. Права на оригинальную мангу Blue Lock и её персонажей принадлежат правообладателям.
